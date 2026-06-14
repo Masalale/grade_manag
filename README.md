@@ -9,6 +9,8 @@ A desktop app for student grades built on C# with Avalonia UI.
 - **Statistics**: Calculate average, highest, and lowest grades.
 - **Validation**: Prevent duplicate entries, empty fields, and invalid input.
 
+![App screenshot](src/App/Assets/screenshot.png)
+
 ## Quick Start
 
 ### Prerequisites
