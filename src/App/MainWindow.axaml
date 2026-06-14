@@ -1,0 +1,42 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="GradeManager.App.MainWindow"
+        Width="450" Height="600"
+        Title="Student Grade Management System">
+
+    <ScrollViewer>
+        <StackPanel Margin="20" Spacing="6">
+
+            <TextBlock Text="Student Grade Management System"
+                       FontSize="18" FontWeight="Bold"/>
+
+            <!-- Add a student -->
+            <TextBlock Text="Add Student" FontWeight="Bold" Margin="0,12,0,0"/>
+            <TextBlock Text="Name:"/>
+            <TextBox x:Name="NameInput"/>
+            <TextBlock Text="Grade (0-100):"/>
+            <TextBox x:Name="GradeInput"/>
+            <Button Content="Add Student" Click="OnAddClick"
+                    Background="#2E7D32" Foreground="White"/>
+            <TextBlock x:Name="AddStatus"/>
+
+            <!-- Search -->
+            <TextBlock Text="Search Student" FontWeight="Bold" Margin="0,12,0,0"/>
+            <TextBox x:Name="SearchInput"/>
+            <Button Content="Search" Click="OnSearchClick"
+                    Background="#1565C0" Foreground="White"/>
+            <TextBlock x:Name="SearchResult"/>
+
+            <!-- List of all students -->
+            <TextBlock Text="All Students" FontWeight="Bold" Margin="0,12,0,0"/>
+            <ListBox x:Name="StudentList" Height="150"/>
+
+            <!-- Statistics -->
+            <TextBlock Text="Statistics" FontWeight="Bold" Margin="0,12,0,0"/>
+            <Button Content="Show Statistics" Click="OnStatsClick"
+                    Background="#6A1B9A" Foreground="White"/>
+            <TextBlock x:Name="StatsText"/>
+
+        </StackPanel>
+    </ScrollViewer>
+</Window>
