@@ -1,5 +1,6 @@
 using Avalonia.Controls;
 using Avalonia.Interactivity;
+using Avalonia.Media;
 
 namespace GradeManager.App;
 
@@ -101,13 +102,13 @@ public partial class MainWindow : Window
         try
         {
             var results = book.Search(SearchInput.Text ?? "");
-            SearchResult.Text = results.Count == 0
-                ? "Student not found."
-                : string.Join("\n", results);
+            SearchResult.Text = results.Count == 0 ? "Student not found." : string.Join("\n", results);
+            SearchResult.Foreground = results.Count == 0 ? Brushes.Red : Brushes.Black;
         }
         catch (Exception ex)
         {
             SearchResult.Text = ex.Message;
+            SearchResult.Foreground = Brushes.Red;
         }
     }
 

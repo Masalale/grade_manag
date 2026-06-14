@@ -18,7 +18,7 @@
             <TextBox x:Name="GradeInput"/>
             <Button Content="Add Student" Click="OnAddClick"
                     Background="#2E7D32" Foreground="White"/>
-            <TextBlock x:Name="AddStatus"/>
+            <TextBlock x:Name="AddStatus" Foreground="Red"/>
 
             <!-- Search -->
             <TextBlock Text="Search Student" FontWeight="Bold" Margin="0,12,0,0"/>
