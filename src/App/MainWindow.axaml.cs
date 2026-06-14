@@ -26,6 +26,9 @@ class GradeBook
         if (string.IsNullOrWhiteSpace(name))
             throw new Exception("Name cannot be empty.");
 
+        if (name.Any(char.IsDigit))
+            throw new Exception("Name cannot contain numbers.");
+
         if (grade < 0 || grade > 100)
             throw new Exception("Grade must be between 0 and 100.");
 
